@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration | CampusConnect</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="brand"><span class="logo">CC</span><span>CampusConnect</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">Menu</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="register.html" class="active">Registration</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark and light mode">Dark</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero register-hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <p class="eyebrow">Student registration</p>
+        <h1>Reserve your event spot</h1>
+        <p>Fill in your details carefully. You will see a confirmation popup after successful validation.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-layout">
+        <div class="info-panel reveal">
+          <p class="eyebrow">Before you submit</p>
+          <h2>Keep your roll number and contact details ready</h2>
+          <p>The event team will use your email and phone number to send schedule updates, venue changes, and participation instructions.</p>
+          <ul class="check-list">
+            <li>Use your official college email when possible.</li>
+            <li>Select the event you want to attend.</li>
+            <li>Submit one form per event registration.</li>
+          </ul>
+        </div>
+
+        <form class="form-card reveal" id="registrationForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name">
+            <small class="error-message"></small>
+          </div>
+          <div class="form-group">
+            <label for="roll">Roll Number</label>
+            <input type="text" id="roll" name="roll" placeholder="Example: CSE2026001">
+            <small class="error-message"></small>
+          </div>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="branch">Branch</label>
+              <select id="branch" name="branch">
+                <option value="">Select branch</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Electronics</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+                <option>Business Administration</option>
+              </select>
+              <small class="error-message"></small>
+            </div>
+            <div class="form-group">
+              <label for="year">Year</label>
+              <select id="year" name="year">
+                <option value="">Select year</option>
+                <option>First Year</option>
+                <option>Second Year</option>
+                <option>Third Year</option>
+                <option>Final Year</option>
+              </select>
+              <small class="error-message"></small>
+            </div>
+          </div>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="student@example.com">
+              <small class="error-message"></small>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="10 digit mobile number">
+              <small class="error-message"></small>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="event">Event</label>
+            <select id="event" name="event">
+              <option value="">Select event</option>
+              <option>TechNova Hackathon</option>
+              <option>Cultural Carnival</option>
+              <option>Sports Meet</option>
+              <option>Startup Pitch Day</option>
+              <option>AI Workshop</option>
+              <option>Leadership Summit</option>
+            </select>
+            <small class="error-message"></small>
+          </div>
+          <button class="btn primary full-width" type="submit">Submit Registration</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="popup" id="successPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+    <div class="popup-box">
+      <button class="popup-close" type="button" aria-label="Close popup">&times;</button>
+      <h2 id="popupTitle">Registration successful!</h2>
+      <p>Your details have been recorded. The event team will contact you soon.</p>
+      <button class="btn primary popup-ok" type="button">Great</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand footer-brand"><span class="logo">CC</span><span>CampusConnect</span></a>
+        <p>Simple registration for every campus event.</p>
+      </div>
+      <div>
+        <h3>Need Help?</h3>
+        <a href="contact.html">Contact team</a>
+        <a href="events.html">View events</a>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <p>Event Office, Block B</p>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+    <p class="copyright">Copyright 2026 CampusConnect. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
